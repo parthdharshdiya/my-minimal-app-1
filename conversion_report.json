@@ -1,0 +1,801 @@
+{
+    "report_version": "1.0",
+    "project_name": "converted-react-app",
+    "source_framework": "Angular",
+    "target_framework": "React",
+    "generated_at": "2026-12-20T12:32:00.708097+00:00",
+    "summary": {
+        "project_name": "converted-react-app",
+        "source_framework": "Angular",
+        "target_framework": "React",
+        "conversion_status": "partial",
+        "files": {
+            "total": 23,
+            "converted": 7,
+            "skipped": 16,
+            "failed": 0
+        },
+        "issues": {
+            "warnings": 0,
+            "errors": 0,
+            "unsupported_features": 5
+        },
+        "conversion_percentage": 30.43,
+        "metadata": {}
+    },
+    "statistics": {
+        "files": {
+            "total": 23,
+            "converted": 7,
+            "skipped": 16,
+            "failed": 0
+        },
+        "components": {
+            "total": 0,
+            "converted": 0,
+            "failed": 0
+        },
+        "services": {
+            "total": 0,
+            "converted": 0,
+            "failed": 0
+        },
+        "routes": {
+            "total": 0,
+            "converted": 0,
+            "failed": 0
+        },
+        "modules": {
+            "total": 0,
+            "converted": 0,
+            "failed": 0
+        },
+        "transformations": {
+            "total": 0,
+            "successful": 0,
+            "failed": 0
+        },
+        "conversion_percentage": 30.43,
+        "transformation_success_percentage": 0.0,
+        "processing_time_seconds": 0.0,
+        "warnings_count": 0,
+        "errors_count": 0,
+        "custom_statistics": {}
+    },
+    "feature_coverage": {
+        "total_features": 5,
+        "fully_supported": 5,
+        "partially_supported": 0,
+        "unsupported_or_review_required": 0,
+        "coverage_percentage": 100.0,
+        "partial_percentage": 0.0,
+        "unsupported_percentage": 0.0,
+        "status_counts": {
+            "partially_supported": 0,
+            "partial": 0,
+            "manual_review": 0,
+            "unsupported": 0,
+            "supported": 0,
+            "converted": 5,
+            "unknown": 0
+        },
+        "features": [
+            {
+                "feature_name": "Addition",
+                "status": "converted",
+                "source_file": null,
+                "target_file": null,
+                "description": "",
+                "metadata": {}
+            },
+            {
+                "feature_name": "App",
+                "status": "converted",
+                "source_file": null,
+                "target_file": null,
+                "description": "",
+                "metadata": {}
+            },
+            {
+                "feature_name": "Counter",
+                "status": "converted",
+                "source_file": null,
+                "target_file": null,
+                "description": "",
+                "metadata": {}
+            },
+            {
+                "feature_name": "History",
+                "status": "converted",
+                "source_file": null,
+                "target_file": null,
+                "description": "",
+                "metadata": {}
+            },
+            {
+                "feature_name": "Squarer",
+                "status": "converted",
+                "source_file": null,
+                "target_file": null,
+                "description": "",
+                "metadata": {}
+            }
+        ]
+    },
+    "unsupported_features": {
+        "total_unsupported_features": 0,
+        "severity_counts": {
+            "critical": 0,
+            "high": 0,
+            "medium": 0,
+            "low": 0,
+            "unknown": 0
+        },
+        "features": [],
+        "requires_manual_review": false
+    },
+    "warning_report": {
+        "total_warnings": 0,
+        "severity_counts": {
+            "critical": 0,
+            "medium": 0,
+            "low": 0,
+            "info": 0,
+            "high": 0,
+            "unknown": 0
+        },
+        "category_counts": {},
+        "warnings": []
+    },
+    "error_report": {
+        "total_errors": 0,
+        "category_counts": {},
+        "stage_counts": {},
+        "errors": [],
+        "conversion_has_errors": false
+    },
+    "metadata": {
+        "modules_20_trace": {
+            "01": {
+                "folder": "01_source_project",
+                "class": "SourceManager",
+                "py_files": 11,
+                "loaded": true,
+                "called": true,
+                "method": "load_project",
+                "status": "executed",
+                "note": ""
+            },
+            "02": {
+                "folder": "02_ast_parsing",
+                "class": "ASTParserManager",
+                "py_files": 13,
+                "loaded": true,
+                "called": true,
+                "method": "parse_project",
+                "status": "executed",
+                "note": ""
+            },
+            "03": {
+                "folder": "03_ast_normalization",
+                "class": "ASTNormalizationManager",
+                "py_files": 10,
+                "loaded": true,
+                "called": true,
+                "method": "normalize_file",
+                "status": "executed",
+                "note": "normalized 23 files"
+            },
+            "04": {
+                "folder": "04_semantic_analysis_package/04_semantic_analysis",
+                "class": "SemanticAnalysisManager",
+                "py_files": 18,
+                "loaded": true,
+                "called": true,
+                "method": "analyze_project",
+                "status": "executed",
+                "note": ""
+            },
+            "05": {
+                "folder": "05_relationship_graph_package (1)/05_relationship_graph",
+                "class": "RelationshipGraphManager",
+                "py_files": 14,
+                "loaded": true,
+                "called": true,
+                "method": "build_project_graph",
+                "status": "executed",
+                "note": ""
+            },
+            "06": {
+                "folder": "06_intermediate_representation",
+                "class": "IRManager",
+                "py_files": 31,
+                "loaded": true,
+                "called": true,
+                "method": "generate",
+                "status": "executed",
+                "note": ""
+            },
+            "07": {
+                "folder": "07_conversion_planning",
+                "class": "ConversionPlanner",
+                "py_files": 11,
+                "loaded": true,
+                "called": true,
+                "method": "plan_from_dict",
+                "status": "executed",
+                "note": ""
+            },
+            "08": {
+                "folder": "08_ast_transformation",
+                "class": "TransformationManager",
+                "py_files": 44,
+                "loaded": true,
+                "called": true,
+                "method": "execute_pipeline",
+                "status": "executed",
+                "note": "transformed 5 components"
+            },
+            "09": {
+                "folder": "09_react_ast",
+                "class": "ReactASTManager",
+                "py_files": 13,
+                "loaded": true,
+                "called": true,
+                "method": "build",
+                "status": "executed",
+                "note": ""
+            },
+            "10": {
+                "folder": "10_code_generation",
+                "class": "CodeGenerationManager",
+                "py_files": 14,
+                "loaded": true,
+                "called": true,
+                "method": "generate",
+                "status": "executed",
+                "note": ""
+            },
+            "11": {
+                "folder": "11_react_runtime_mapping",
+                "class": "RuntimeMappingManager",
+                "py_files": 14,
+                "loaded": true,
+                "called": true,
+                "method": "transform_feature",
+                "status": "executed",
+                "note": "available mappers: ['services', 'dependencies', 'lifecycle', 'observables', 'signals', 'directives']"
+            },
+            "12": {
+                "folder": "12_dependency_management",
+                "class": "DependencyManager",
+                "py_files": 10,
+                "loaded": true,
+                "called": true,
+                "method": "transform",
+                "status": "executed",
+                "note": ""
+            },
+            "13": {
+                "folder": "13_style_asset_conversion",
+                "class": "StyleConversionManager",
+                "py_files": 13,
+                "loaded": true,
+                "called": false,
+                "method": null,
+                "status": "loaded",
+                "note": ""
+            },
+            "14": {
+                "folder": "14_validation",
+                "class": "ValidationManager",
+                "py_files": 19,
+                "loaded": true,
+                "called": true,
+                "method": "validate",
+                "status": "executed",
+                "note": ""
+            },
+            "15": {
+                "folder": "15_testing",
+                "class": "TestingManager",
+                "py_files": 11,
+                "loaded": true,
+                "called": true,
+                "method": "generate_tests",
+                "status": "executed",
+                "note": ""
+            },
+            "16": {
+                "folder": "16_recovery",
+                "class": "RecoveryManager",
+                "py_files": 10,
+                "loaded": true,
+                "called": true,
+                "method": "get_recovery_status",
+                "status": "executed",
+                "note": ""
+            },
+            "17": {
+                "folder": "17_output",
+                "class": "OutputProjectManager",
+                "py_files": 8,
+                "loaded": true,
+                "called": true,
+                "method": "create_output",
+                "status": "executed",
+                "note": "wrote 12 files"
+            },
+            "18": {
+                "folder": "18_reporting",
+                "class": "ConversionReportGenerator",
+                "py_files": 9,
+                "loaded": true,
+                "called": true,
+                "method": "generate_report",
+                "status": "loaded",
+                "note": ""
+            },
+            "19": {
+                "folder": "19_node_ast_worker",
+                "class": "NodeASTWorker (Node.js/TS)",
+                "py_files": 0,
+                "loaded": true,
+                "called": true,
+                "method": "registered_worker_dir",
+                "status": "executed",
+                "note": "built=False, src=True, node_modules=True"
+            },
+            "20": {
+                "folder": "20_migration_compatibility",
+                "class": "MigrationCompatibilityManager",
+                "py_files": 11,
+                "loaded": true,
+                "called": true,
+                "method": "analyze",
+                "status": "executed",
+                "note": ""
+            },
+            "21": {
+                "folder": "21_react_project_scaffolding",
+                "class": "ReactProjectScaffoldingManager",
+                "py_files": 35,
+                "loaded": true,
+                "called": true,
+                "method": "create_project",
+                "status": "executed",
+                "note": "mode=vite_cli, project=my-minimal-app; submodules=35/39 called (4 empty)",
+                "files_total": 39,
+                "files_called": 35,
+                "files_empty": 4,
+                "submodules_trace": {
+                    "__init__.py": {
+                        "called": false,
+                        "class": null,
+                        "status": "empty_file",
+                        "note": "0 bytes"
+                    },
+                    "generation/__init__.py": {
+                        "called": false,
+                        "class": null,
+                        "status": "empty_file",
+                        "note": "0 bytes"
+                    },
+                    "generation/react_file_generation_scheduler.py": {
+                        "called": true,
+                        "class": "ReactFileGenerationScheduler",
+                        "method": "generate_schedule",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "generation/react_file_writer.py": {
+                        "called": true,
+                        "class": "ReactFileWriter",
+                        "method": "file_exists",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "generation/react_target_directory_allocator.py": {
+                        "called": true,
+                        "class": "ReactTargetDirectoryAllocator",
+                        "method": "create_all",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "generation/react_target_file_allocator.py": {
+                        "called": true,
+                        "class": "ReactTargetFileAllocator",
+                        "method": "allocate_many",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "integration/__init__.py": {
+                        "called": true,
+                        "class": "package",
+                        "method": "import_module",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "integration/react_app_integrator.py": {
+                        "called": true,
+                        "class": "ReactEntryPointIntegrator",
+                        "method": "validate_entry_point",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "integration/react_dependency_integrator.py": {
+                        "called": true,
+                        "class": "ReactDependencyIntegrator",
+                        "method": "validate_dependencies",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "integration/react_entry_point_integrator.py": {
+                        "called": false,
+                        "class": null,
+                        "status": "empty_file",
+                        "note": "0 bytes"
+                    },
+                    "integration/react_import_integrator.py": {
+                        "called": true,
+                        "class": "ReactImportIntegrator",
+                        "method": "validate_imports",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "integration/react_provider_integrator.py": {
+                        "called": true,
+                        "class": "ReactProviderIntegrator",
+                        "method": "validate_providers",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "integration/react_route_integrator.py": {
+                        "called": true,
+                        "class": "ReactRouteIntegrator",
+                        "method": "validate_routes",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "mapping/__init__.py": {
+                        "called": true,
+                        "class": "package",
+                        "method": "import_module",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "mapping/angular_react_file_mapper.py": {
+                        "called": true,
+                        "class": "AngularReactFileMapper",
+                        "method": "map_files",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "mapping/angular_react_folder_mapper.py": {
+                        "called": false,
+                        "class": null,
+                        "status": "empty_file",
+                        "note": "0 bytes"
+                    },
+                    "mapping/component_file_mapper.py": {
+                        "called": true,
+                        "class": "ComponentFileMapper",
+                        "method": "map_file",
+                        "status": "executed_with_note",
+                        "note": "ValueError: Unsupported Angular component file: D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\app\\app.ts"
+                    },
+                    "mapping/configuration_file_mapper.py": {
+                        "called": true,
+                        "class": "ConfigurationFileMapper",
+                        "method": "get_supported_mappings",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "mapping/routing_file_mapper.py": {
+                        "called": true,
+                        "class": "RoutingFileMapper",
+                        "method": "map_file",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "mapping/service_file_mapper.py": {
+                        "called": true,
+                        "class": "ServiceFileMapper",
+                        "method": "map_file",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "react_project_config_manager.py": {
+                        "called": true,
+                        "class": "ReactProjectConfigManager",
+                        "status": "executed",
+                        "note": "via create_project"
+                    },
+                    "react_project_directory_creator.py": {
+                        "called": true,
+                        "class": "ReactProjectDirectoryCreator",
+                        "status": "executed",
+                        "note": "via create_project"
+                    },
+                    "react_project_file_creator.py": {
+                        "called": true,
+                        "class": "ReactProjectFileCreator",
+                        "status": "executed",
+                        "note": "via create_project"
+                    },
+                    "react_project_initializer.py": {
+                        "called": true,
+                        "class": "ReactProjectInitializer",
+                        "status": "executed",
+                        "note": "via create_project"
+                    },
+                    "react_project_preservation_manager.py": {
+                        "called": true,
+                        "class": "ReactProjectPreservationManager",
+                        "status": "executed",
+                        "note": "via create_project"
+                    },
+                    "react_project_scaffolding_manager.py": {
+                        "called": true,
+                        "class": "ReactProjectScaffoldingManager",
+                        "status": "executed",
+                        "note": "via create_project"
+                    },
+                    "react_project_structure_builder.py": {
+                        "called": true,
+                        "class": "ReactProjectStructureBuilder",
+                        "status": "executed",
+                        "note": "via create_project"
+                    },
+                    "results/__init__.py": {
+                        "called": true,
+                        "class": "package",
+                        "method": "import_module",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "results/react_file_mapping_result.py": {
+                        "called": true,
+                        "class": "ReactFileMappingResult",
+                        "method": "start+complete",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "results/react_scaffolding_result.py": {
+                        "called": true,
+                        "class": "ReactScaffoldingResult",
+                        "method": "start+complete",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "results/react_structure_result.py": {
+                        "called": true,
+                        "class": "ReactStructureResult",
+                        "method": "start+complete",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "structure/__init__.py": {
+                        "called": true,
+                        "class": "package",
+                        "method": "import_module",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "structure/react_directory_registry.py": {
+                        "called": true,
+                        "class": "ReactDirectoryRegistry",
+                        "method": "register_defaults+create_all",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "structure/react_file_path_mapper.py": {
+                        "called": true,
+                        "class": "ReactFilePathMapper",
+                        "method": "map_multiple",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "structure/react_file_registry.py": {
+                        "called": true,
+                        "class": "ReactFileRegistry",
+                        "method": "register+mark_completed",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "structure/react_folder_mapper.py": {
+                        "called": true,
+                        "class": "ReactFolderMapper",
+                        "method": "map_folders",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "structure/react_structure_validator.py": {
+                        "called": true,
+                        "class": "ReactStructureValidator",
+                        "method": "validate_all",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "vite_project_creator.py": {
+                        "called": true,
+                        "class": "ViteProjectCreator",
+                        "method": "is_created",
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "vite_template_manager.py": {
+                        "called": true,
+                        "class": "ViteTemplateManager",
+                        "status": "executed",
+                        "note": "via create_project"
+                    }
+                }
+            },
+            "22": {
+                "folder": "feature_conversion",
+                "class": "FeatureConversionManager",
+                "py_files": 277,
+                "loaded": true,
+                "called": true,
+                "method": "convert_project",
+                "status": "executed",
+                "note": "detected=14, completed=7, skipped=6, root=7/7, subpackages=16/16",
+                "root_modules_trace": {
+                    "feature_registry.py": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "feature_support_registry.py": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "feature_mapping_registry.py": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "feature_dependency_resolver.py": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "feature_detection_manager.py": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "feature_conversion_manager.py": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "feature_conversion_orchestrator.py": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    }
+                },
+                "subpackages_trace": {
+                    "analysis": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "animations": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "components": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "conversion": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "decorators": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "directives": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "forms": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "modules": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "pipes": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "routing": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "rxjs": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "services": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "signals": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "templates": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "utilities": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "validation": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    }
+                },
+                "detected_features": [
+                    "business_logic",
+                    "components",
+                    "host_bindings",
+                    "inputs",
+                    "outputs",
+                    "providers",
+                    "error_handling",
+                    "routing",
+                    "computed",
+                    "signals",
+                    "styles",
+                    "control_flow",
+                    "templates",
+                    "utilities"
+                ],
+                "completed_features": [
+                    "components",
+                    "error_handling",
+                    "routing",
+                    "computed",
+                    "signals",
+                    "templates",
+                    "utilities"
+                ],
+                "skipped_features": [
+                    "business_logic",
+                    "inputs",
+                    "outputs",
+                    "providers",
+                    "styles",
+                    "control_flow"
+                ],
+                "failed_features": [],
+                "registered_converters": 24
+            }
+        }
+    }
+}
