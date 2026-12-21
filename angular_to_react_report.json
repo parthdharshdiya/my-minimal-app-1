@@ -1,21 +1,21 @@
 {
-  "job_id": "d10d5896",
+  "job_id": "31dc88df",
   "status": "completed",
-  "source_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app",
-  "output_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\_ast_stage\\frontend_out",
+  "source_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app",
+  "output_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\_ast_stage\\frontend_out",
   "source_framework": "angular",
   "target_framework": "react",
   "source_framework_version": null,
   "target_framework_version": null,
-  "started_at": "2026-12-20T12:31:42.131599+00:00",
-  "completed_at": "2026-12-20T12:32:01.201592+00:00",
-  "duration_seconds": 19.0707,
+  "started_at": "2026-12-21T08:51:49.860284+00:00",
+  "completed_at": "2026-12-21T08:51:51.671998+00:00",
+  "duration_seconds": 1.8122,
   "analysis_result": {
-    "source_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app",
-    "file_count": 23,
+    "source_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app",
+    "file_count": 27,
     "source": {
       "success": true,
-      "project_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app",
+      "project_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app",
       "project_name": "my-minimal-app",
       "message": "Angular source project loaded and registered successfully.",
       "errors": [],
@@ -23,7 +23,7 @@
       "data": {
         "detection": {
           "is_angular": true,
-          "project_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app",
+          "project_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app",
           "confidence": 1.0,
           "indicators": [
             "angular.json",
@@ -48,16 +48,16 @@
           "errors": []
         },
         "structure": {
-          "root": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app",
-          "source_directory": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src",
-          "app_directory": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\app",
+          "root": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app",
+          "source_directory": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src",
+          "app_directory": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\app",
           "assets_directory": null,
           "environments_directory": null,
-          "angular_config": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\angular.json",
-          "package_json": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\package.json",
-          "tsconfig": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\tsconfig.json",
-          "main_file": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\main.ts",
-          "bootstrap_file": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\main.ts",
+          "angular_config": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\angular.json",
+          "package_json": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\package.json",
+          "tsconfig": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\tsconfig.json",
+          "main_file": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\main.ts",
+          "bootstrap_file": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\main.ts",
           "discovered_directories": [
             "public",
             "src",
@@ -65,7 +65,9 @@
             "src/app/addition",
             "src/app/counter",
             "src/app/history",
-            "src/app/squarer"
+            "src/app/services",
+            "src/app/squarer",
+            "src/app/stats"
           ],
           "discovered_files": [
             ".gitignore",
@@ -94,34 +96,38 @@
             "src/app/history/history.css",
             "src/app/history/history.html",
             "src/app/history/history.ts",
-            "src/app/squarer/squarer.ts"
+            "src/app/services/calculator_service.ts",
+            "src/app/squarer/squarer.ts",
+            "src/app/stats/stats.css",
+            "src/app/stats/stats.html",
+            "src/app/stats/stats.ts"
           ]
         },
         "source_context": {
-          "project_root": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app",
+          "project_root": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app",
           "project_name": "my-minimal-app",
           "angular_version": "^22.2.0",
           "metadata": {
             "source_type": "directory",
             "angular_version": "^22.2.0",
             "registration_summary": {
-              "registered_files": 27,
-              "registered_folders": 7,
+              "registered_files": 31,
+              "registered_folders": 9,
               "skipped_files": 0,
               "skipped_directories": 0,
               "registration_errors": []
             },
             "project_structure": {
-              "root": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app",
-              "source_directory": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src",
-              "app_directory": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\app",
+              "root": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app",
+              "source_directory": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src",
+              "app_directory": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\app",
               "assets_directory": null,
               "environments_directory": null,
-              "angular_config": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\angular.json",
-              "package_json": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\package.json",
-              "tsconfig": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\tsconfig.json",
-              "main_file": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\main.ts",
-              "bootstrap_file": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\main.ts",
+              "angular_config": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\angular.json",
+              "package_json": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\package.json",
+              "tsconfig": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\tsconfig.json",
+              "main_file": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\main.ts",
+              "bootstrap_file": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\main.ts",
               "discovered_directories": [
                 "public",
                 "src",
@@ -129,7 +135,9 @@
                 "src/app/addition",
                 "src/app/counter",
                 "src/app/history",
-                "src/app/squarer"
+                "src/app/services",
+                "src/app/squarer",
+                "src/app/stats"
               ],
               "discovered_files": [
                 ".gitignore",
@@ -158,16 +166,20 @@
                 "src/app/history/history.css",
                 "src/app/history/history.html",
                 "src/app/history/history.ts",
-                "src/app/squarer/squarer.ts"
+                "src/app/services/calculator_service.ts",
+                "src/app/squarer/squarer.ts",
+                "src/app/stats/stats.css",
+                "src/app/stats/stats.html",
+                "src/app/stats/stats.ts"
               ]
             }
           },
-          "file_count": 27,
-          "folder_count": 7
+          "file_count": 31,
+          "folder_count": 9
         },
         "registration_summary": {
-          "registered_files": 27,
-          "registered_folders": 7,
+          "registered_files": 31,
+          "registered_folders": 9,
           "skipped_files": 0,
           "skipped_directories": 0,
           "registration_errors": []
@@ -175,9 +187,9 @@
       }
     },
     "parsed_summary": {
-      "total_parsed": 23
+      "total_parsed": 27
     },
-    "normalized_count": 23,
+    "normalized_count": 27,
     "semantic": {
       "success": true,
       "project_name": "my-minimal-app",
@@ -201,7 +213,15 @@
       "modules": [],
       "directives": [],
       "pipes": [],
-      "services": [],
+      "services": [
+        {
+          "name": "UnknownService",
+          "provided_in": null,
+          "providers": [],
+          "file_path": "src/app/services/calculator_service.ts",
+          "migration_note": "Map service responsibilities to React hooks, context providers, or plain modules."
+        }
+      ],
       "dependency_injection": [],
       "lifecycle": [],
       "state": [],
@@ -222,7 +242,7 @@
         {
           "decorator": "component",
           "target": null,
-          "metadata": "{\n  imports: [RouterOutlet, Counter, Addition, Squarer, History],\n  selector: 'app-root',\n  styles: [],\n  template: `\n    <h1>Hello, {{ title(",
+          "metadata": "{\n  imports: [RouterOutlet, Counter, Addition, Squarer, History, Stats],\n  selector: 'app-root',\n  styles: [],\n  template: `\n    <h1>Hello, {{ title(",
           "file_path": "src/app/app.ts",
           "semantic_role": "Angular framework metadata"
         },
@@ -241,10 +261,24 @@
           "semantic_role": "Angular framework metadata"
         },
         {
+          "decorator": "injectable",
+          "target": null,
+          "metadata": "{\n  providedIn: 'root',\n}",
+          "file_path": "src/app/services/calculator_service.ts",
+          "semantic_role": "Angular framework metadata"
+        },
+        {
           "decorator": "component",
           "target": null,
           "metadata": "{\n  selector: 'app-squarer',\n  template: `\n    <p>({{ a(",
           "file_path": "src/app/squarer/squarer.ts",
+          "semantic_role": "Angular framework metadata"
+        },
+        {
+          "decorator": "component",
+          "target": null,
+          "metadata": "{\n  selector: 'app-stats',\n  templateUrl: './stats.html',\n  styleUrls: ['./stats.css'],\n}",
+          "file_path": "src/app/stats/stats.ts",
           "semantic_role": "Angular framework metadata"
         },
         {
@@ -257,7 +291,7 @@
         {
           "decorator": "component",
           "target": null,
-          "metadata": "{\n  imports: [RouterOutlet, Counter, Addition, Squarer, History],\n  selector: 'app-root',\n  styles: [],\n  template: `\n    <h1>Hello, {{ title(",
+          "metadata": "{\n  imports: [RouterOutlet, Counter, Addition, Squarer, History, Stats],\n  selector: 'app-root',\n  styles: [],\n  template: `\n    <h1>Hello, {{ title(",
           "file_path": null,
           "semantic_role": "Angular framework metadata"
         },
@@ -276,9 +310,23 @@
           "semantic_role": "Angular framework metadata"
         },
         {
+          "decorator": "injectable",
+          "target": null,
+          "metadata": "{\n  providedIn: 'root',\n}",
+          "file_path": null,
+          "semantic_role": "Angular framework metadata"
+        },
+        {
           "decorator": "component",
           "target": null,
           "metadata": "{\n  selector: 'app-squarer',\n  template: `\n    <p>({{ a(",
+          "file_path": null,
+          "semantic_role": "Angular framework metadata"
+        },
+        {
+          "decorator": "component",
+          "target": null,
+          "metadata": "{\n  selector: 'app-stats',\n  templateUrl: './stats.html',\n  styleUrls: ['./stats.css'],\n}",
           "file_path": null,
           "semantic_role": "Angular framework metadata"
         }
@@ -585,7 +633,87 @@
             "decorators"
           ]
         },
+        "src/app/services/calculator_service.ts": {
+          "analyzed": true,
+          "categories": [
+            "components",
+            "modules",
+            "directives",
+            "pipes",
+            "services",
+            "dependency_injection",
+            "lifecycle",
+            "state",
+            "signals",
+            "observables",
+            "business_logic",
+            "template_bindings",
+            "forms",
+            "routing",
+            "decorators"
+          ]
+        },
         "src/app/squarer/squarer.ts": {
+          "analyzed": true,
+          "categories": [
+            "components",
+            "modules",
+            "directives",
+            "pipes",
+            "services",
+            "dependency_injection",
+            "lifecycle",
+            "state",
+            "signals",
+            "observables",
+            "business_logic",
+            "template_bindings",
+            "forms",
+            "routing",
+            "decorators"
+          ]
+        },
+        "src/app/stats/stats.css": {
+          "analyzed": true,
+          "categories": [
+            "components",
+            "modules",
+            "directives",
+            "pipes",
+            "services",
+            "dependency_injection",
+            "lifecycle",
+            "state",
+            "signals",
+            "observables",
+            "business_logic",
+            "template_bindings",
+            "forms",
+            "routing",
+            "decorators"
+          ]
+        },
+        "src/app/stats/stats.html": {
+          "analyzed": true,
+          "categories": [
+            "components",
+            "modules",
+            "directives",
+            "pipes",
+            "services",
+            "dependency_injection",
+            "lifecycle",
+            "state",
+            "signals",
+            "observables",
+            "business_logic",
+            "template_bindings",
+            "forms",
+            "routing",
+            "decorators"
+          ]
+        },
+        "src/app/stats/stats.ts": {
           "analyzed": true,
           "categories": [
             "components",
@@ -766,7 +894,7 @@
           "decorators"
         ],
         "strict": false,
-        "input_file_count": 23
+        "input_file_count": 27
       }
     },
     "graph": {
@@ -860,7 +988,7 @@
             "files": [
               {
                 "success": true,
-                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\angular.json",
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\angular.json",
                 "parser_name": "ASTParserManager",
                 "language": "json",
                 "ast": {
@@ -985,7 +1113,7 @@
               },
               {
                 "success": true,
-                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\package-lock.json",
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\package-lock.json",
                 "parser_name": "ASTParserManager",
                 "language": "json",
                 "ast": {
@@ -8504,7 +8632,7 @@
               },
               {
                 "success": true,
-                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\package.json",
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\package.json",
                 "parser_name": "ASTParserManager",
                 "language": "json",
                 "ast": {
@@ -8558,7 +8686,7 @@
               },
               {
                 "success": true,
-                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\app\\addition\\addition.ts",
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\app\\addition\\addition.ts",
                 "parser_name": "ASTParserManager",
                 "language": "typescript",
                 "ast": {
@@ -8615,7 +8743,7 @@
               },
               {
                 "success": true,
-                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\app\\app.config.server.ts",
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\app\\app.config.server.ts",
                 "parser_name": "ASTParserManager",
                 "language": "typescript",
                 "ast": {
@@ -8701,7 +8829,7 @@
               },
               {
                 "success": true,
-                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\app\\app.config.ts",
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\app\\app.config.ts",
                 "parser_name": "ASTParserManager",
                 "language": "typescript",
                 "ast": {
@@ -8787,7 +8915,7 @@
               },
               {
                 "success": true,
-                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\app\\app.routes.server.ts",
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\app\\app.routes.server.ts",
                 "parser_name": "ASTParserManager",
                 "language": "typescript",
                 "ast": {
@@ -8842,7 +8970,7 @@
               },
               {
                 "success": true,
-                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\app\\app.routes.ts",
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\app\\app.routes.ts",
                 "parser_name": "ASTParserManager",
                 "language": "typescript",
                 "ast": {
@@ -8886,7 +9014,7 @@
               },
               {
                 "success": true,
-                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\app\\app.ts",
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\app\\app.ts",
                 "parser_name": "ASTParserManager",
                 "language": "typescript",
                 "ast": {
@@ -8897,7 +9025,7 @@
                     {
                       "type": "class",
                       "name": "App",
-                      "line": 32
+                      "line": 36
                     }
                   ],
                   "imports": [
@@ -8930,6 +9058,16 @@
                       "type": "ImportDeclaration",
                       "source": "./history/history",
                       "line": 6
+                    },
+                    {
+                      "type": "ImportDeclaration",
+                      "source": "./stats/stats",
+                      "line": 7
+                    },
+                    {
+                      "type": "ImportDeclaration",
+                      "source": "./services/calculator_service",
+                      "line": 8
                     }
                   ],
                   "diagnostics": []
@@ -8939,7 +9077,7 @@
                   {
                     "type": "ImportDeclaration",
                     "module": "@angular/core",
-                    "import_clause": "{ Component, computed, signal }",
+                    "import_clause": "{ Component, computed, inject, signal }",
                     "is_relative": false,
                     "is_angular": true,
                     "is_rxjs": false,
@@ -8984,19 +9122,37 @@
                   {
                     "type": "ImportDeclaration",
                     "module": "./history/history",
-                    "import_clause": "{ History, HistoryItem }",
+                    "import_clause": "{ History }",
                     "is_relative": true,
                     "is_angular": false,
                     "is_rxjs": false,
                     "line": 6
+                  },
+                  {
+                    "type": "ImportDeclaration",
+                    "module": "./stats/stats",
+                    "import_clause": "{ Stats }",
+                    "is_relative": true,
+                    "is_angular": false,
+                    "is_rxjs": false,
+                    "line": 7
+                  },
+                  {
+                    "type": "ImportDeclaration",
+                    "module": "./services/calculator_service",
+                    "import_clause": "{ CalculatorService }",
+                    "is_relative": true,
+                    "is_angular": false,
+                    "is_rxjs": false,
+                    "line": 8
                   }
                 ],
                 "decorators": [
                   {
                     "type": "Decorator",
                     "name": "Component",
-                    "arguments": "{\n  imports: [RouterOutlet, Counter, Addition, Squarer, History],\n  selector: 'app-root',\n  styles: [],\n  template: `\n    <h1>Hello, {{ title(",
-                    "line": 8
+                    "arguments": "{\n  imports: [RouterOutlet, Counter, Addition, Squarer, History, Stats],\n  selector: 'app-root',\n  styles: [],\n  template: `\n    <h1>Hello, {{ title(",
+                    "line": 10
                   }
                 ],
                 "diagnostics": [],
@@ -9013,7 +9169,7 @@
               },
               {
                 "success": true,
-                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\app\\counter\\counter.css",
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\app\\counter\\counter.css",
                 "parser_name": "ASTParserManager",
                 "language": "css",
                 "ast": {
@@ -9139,7 +9295,7 @@
               },
               {
                 "success": true,
-                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\app\\counter\\counter.html",
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\app\\counter\\counter.html",
                 "parser_name": "ASTParserManager",
                 "language": "html",
                 "ast": {
@@ -9233,7 +9389,7 @@
               },
               {
                 "success": true,
-                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\app\\counter\\counter.ts",
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\app\\counter\\counter.ts",
                 "parser_name": "ASTParserManager",
                 "language": "typescript",
                 "ast": {
@@ -9290,7 +9446,7 @@
               },
               {
                 "success": true,
-                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\app\\history\\history.css",
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\app\\history\\history.css",
                 "parser_name": "ASTParserManager",
                 "language": "css",
                 "ast": {
@@ -9454,7 +9610,7 @@
               },
               {
                 "success": true,
-                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\app\\history\\history.html",
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\app\\history\\history.html",
                 "parser_name": "ASTParserManager",
                 "language": "html",
                 "ast": {
@@ -9581,7 +9737,7 @@
               },
               {
                 "success": true,
-                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\app\\history\\history.ts",
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\app\\history\\history.ts",
                 "parser_name": "ASTParserManager",
                 "language": "typescript",
                 "ast": {
@@ -9643,7 +9799,78 @@
               },
               {
                 "success": true,
-                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\app\\squarer\\squarer.ts",
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\app\\services\\calculator_service.ts",
+                "parser_name": "ASTParserManager",
+                "language": "typescript",
+                "ast": {
+                  "type": "Program",
+                  "language": "typescript",
+                  "backend": "regex_fallback",
+                  "nodes": [
+                    {
+                      "type": "class",
+                      "name": "CalculatorService",
+                      "line": 9
+                    }
+                  ],
+                  "imports": [
+                    {
+                      "type": "ImportDeclaration",
+                      "source": "@angular/core",
+                      "line": 1
+                    },
+                    {
+                      "type": "ImportDeclaration",
+                      "source": "../history/history",
+                      "line": 2
+                    }
+                  ],
+                  "diagnostics": []
+                },
+                "nodes": [],
+                "imports": [
+                  {
+                    "type": "ImportDeclaration",
+                    "module": "@angular/core",
+                    "import_clause": "{ Injectable, computed, effect, signal }",
+                    "is_relative": false,
+                    "is_angular": true,
+                    "is_rxjs": false,
+                    "line": 1
+                  },
+                  {
+                    "type": "ImportDeclaration",
+                    "module": "../history/history",
+                    "import_clause": "{ HistoryItem }",
+                    "is_relative": true,
+                    "is_angular": false,
+                    "is_rxjs": false,
+                    "line": 2
+                  }
+                ],
+                "decorators": [
+                  {
+                    "type": "Decorator",
+                    "name": "Injectable",
+                    "arguments": "{\n  providedIn: 'root',\n}",
+                    "line": 6
+                  }
+                ],
+                "diagnostics": [],
+                "errors": [],
+                "warnings": [],
+                "metadata": {
+                  "routes": {
+                    "type": "AngularRoutes",
+                    "routes": [],
+                    "route_count": 0
+                  }
+                },
+                "relative_path": "src/app/services/calculator_service.ts"
+              },
+              {
+                "success": true,
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\app\\squarer\\squarer.ts",
                 "parser_name": "ASTParserManager",
                 "language": "typescript",
                 "ast": {
@@ -9700,7 +9927,443 @@
               },
               {
                 "success": true,
-                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\index.html",
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\app\\stats\\stats.css",
+                "parser_name": "ASTParserManager",
+                "language": "css",
+                "ast": {
+                  "type": "StyleSheet",
+                  "rules": [
+                    {
+                      "type": "StyleRule",
+                      "selector": ".stats-card",
+                      "declarations": [
+                        {
+                          "property": "margin-top",
+                          "value": "20px"
+                        },
+                        {
+                          "property": "padding",
+                          "value": "16px"
+                        },
+                        {
+                          "property": "border",
+                          "value": "1px solid #cbd5e1"
+                        },
+                        {
+                          "property": "border-radius",
+                          "value": "8px"
+                        },
+                        {
+                          "property": "max-width",
+                          "value": "420px"
+                        },
+                        {
+                          "property": "background-color",
+                          "value": "#ffffff"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "StyleRule",
+                      "selector": ".stats-top",
+                      "declarations": [
+                        {
+                          "property": "display",
+                          "value": "flex"
+                        },
+                        {
+                          "property": "justify-content",
+                          "value": "space-between"
+                        },
+                        {
+                          "property": "align-items",
+                          "value": "center"
+                        },
+                        {
+                          "property": "margin-bottom",
+                          "value": "12px"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "StyleRule",
+                      "selector": ".stats-top h3",
+                      "declarations": [
+                        {
+                          "property": "margin",
+                          "value": "0"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "StyleRule",
+                      "selector": ".badge",
+                      "declarations": [
+                        {
+                          "property": "padding",
+                          "value": "3px 10px"
+                        },
+                        {
+                          "property": "border-radius",
+                          "value": "999px"
+                        },
+                        {
+                          "property": "font-size",
+                          "value": "12px"
+                        },
+                        {
+                          "property": "font-weight",
+                          "value": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "StyleRule",
+                      "selector": ".badge-gray",
+                      "declarations": [
+                        {
+                          "property": "background",
+                          "value": "#e2e8f0"
+                        },
+                        {
+                          "property": "color",
+                          "value": "#334155"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "StyleRule",
+                      "selector": ".badge-blue",
+                      "declarations": [
+                        {
+                          "property": "background",
+                          "value": "#dbeafe"
+                        },
+                        {
+                          "property": "color",
+                          "value": "#1d4ed8"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "StyleRule",
+                      "selector": ".badge-green",
+                      "declarations": [
+                        {
+                          "property": "background",
+                          "value": "#dcfce7"
+                        },
+                        {
+                          "property": "color",
+                          "value": "#15803d"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "StyleRule",
+                      "selector": ".stats-grid",
+                      "declarations": [
+                        {
+                          "property": "display",
+                          "value": "flex"
+                        },
+                        {
+                          "property": "gap",
+                          "value": "12px"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "StyleRule",
+                      "selector": ".stat-item",
+                      "declarations": [
+                        {
+                          "property": "flex",
+                          "value": "1"
+                        },
+                        {
+                          "property": "padding",
+                          "value": "10px"
+                        },
+                        {
+                          "property": "background",
+                          "value": "#f8fafc"
+                        },
+                        {
+                          "property": "border",
+                          "value": "1px solid #e2e8f0"
+                        },
+                        {
+                          "property": "border-radius",
+                          "value": "6px"
+                        },
+                        {
+                          "property": "text-align",
+                          "value": "center"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "StyleRule",
+                      "selector": ".stat-label",
+                      "declarations": [
+                        {
+                          "property": "display",
+                          "value": "block"
+                        },
+                        {
+                          "property": "font-size",
+                          "value": "12px"
+                        },
+                        {
+                          "property": "color",
+                          "value": "#64748b"
+                        }
+                      ]
+                    }
+                  ],
+                  "diagnostics": []
+                },
+                "nodes": [],
+                "imports": [],
+                "decorators": [],
+                "diagnostics": [],
+                "errors": [],
+                "warnings": [],
+                "metadata": {},
+                "relative_path": "src/app/stats/stats.css"
+              },
+              {
+                "success": true,
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\app\\stats\\stats.html",
+                "parser_name": "ASTParserManager",
+                "language": "html",
+                "ast": {
+                  "type": "AngularTemplate",
+                  "elements": [
+                    {
+                      "type": "Element",
+                      "tag": "div",
+                      "attributes": {
+                        "class": "stats-card"
+                      },
+                      "line": 1
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "div",
+                      "attributes": {
+                        "class": "stats-top"
+                      },
+                      "line": 2
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "h3",
+                      "attributes": {},
+                      "line": 3
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "span",
+                      "attributes": {
+                        "class": "badge badge-gray"
+                      },
+                      "line": 6
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "span",
+                      "attributes": {
+                        "class": "badge badge-blue"
+                      },
+                      "line": 9
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "span",
+                      "attributes": {
+                        "class": "badge badge-green"
+                      },
+                      "line": 12
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "div",
+                      "attributes": {
+                        "class": "stats-grid"
+                      },
+                      "line": 17
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "div",
+                      "attributes": {
+                        "class": "stat-item"
+                      },
+                      "line": 18
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "span",
+                      "attributes": {
+                        "class": "stat-label"
+                      },
+                      "line": 19
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "strong",
+                      "attributes": {},
+                      "line": 20
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "div",
+                      "attributes": {
+                        "class": "stat-item"
+                      },
+                      "line": 22
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "span",
+                      "attributes": {
+                        "class": "stat-label"
+                      },
+                      "line": 23
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "strong",
+                      "attributes": {},
+                      "line": 24
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "div",
+                      "attributes": {
+                        "class": "stat-item"
+                      },
+                      "line": 26
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "span",
+                      "attributes": {
+                        "class": "stat-label"
+                      },
+                      "line": 27
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "strong",
+                      "attributes": {},
+                      "line": 28
+                    }
+                  ],
+                  "bindings": [],
+                  "events": [],
+                  "structural_directives": [],
+                  "interpolations": [
+                    {
+                      "expression": "total()",
+                      "line": 20
+                    },
+                    {
+                      "expression": "averageSum()",
+                      "line": 24
+                    },
+                    {
+                      "expression": "highestSquare()",
+                      "line": 28
+                    }
+                  ],
+                  "diagnostics": []
+                },
+                "nodes": [],
+                "imports": [],
+                "decorators": [],
+                "diagnostics": [],
+                "errors": [],
+                "warnings": [],
+                "metadata": {},
+                "relative_path": "src/app/stats/stats.html"
+              },
+              {
+                "success": true,
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\app\\stats\\stats.ts",
+                "parser_name": "ASTParserManager",
+                "language": "typescript",
+                "ast": {
+                  "type": "Program",
+                  "language": "typescript",
+                  "backend": "regex_fallback",
+                  "nodes": [
+                    {
+                      "type": "class",
+                      "name": "Stats",
+                      "line": 9
+                    }
+                  ],
+                  "imports": [
+                    {
+                      "type": "ImportDeclaration",
+                      "source": "@angular/core",
+                      "line": 1
+                    },
+                    {
+                      "type": "ImportDeclaration",
+                      "source": "../services/calculator_service",
+                      "line": 2
+                    }
+                  ],
+                  "diagnostics": []
+                },
+                "nodes": [],
+                "imports": [
+                  {
+                    "type": "ImportDeclaration",
+                    "module": "@angular/core",
+                    "import_clause": "{ Component, inject }",
+                    "is_relative": false,
+                    "is_angular": true,
+                    "is_rxjs": false,
+                    "line": 1
+                  },
+                  {
+                    "type": "ImportDeclaration",
+                    "module": "../services/calculator_service",
+                    "import_clause": "{ CalculatorService }",
+                    "is_relative": true,
+                    "is_angular": false,
+                    "is_rxjs": false,
+                    "line": 2
+                  }
+                ],
+                "decorators": [
+                  {
+                    "type": "Decorator",
+                    "name": "Component",
+                    "arguments": "{\n  selector: 'app-stats',\n  templateUrl: './stats.html',\n  styleUrls: ['./stats.css'],\n}",
+                    "line": 4
+                  }
+                ],
+                "diagnostics": [],
+                "errors": [],
+                "warnings": [],
+                "metadata": {
+                  "routes": {
+                    "type": "AngularRoutes",
+                    "routes": [],
+                    "route_count": 0
+                  }
+                },
+                "relative_path": "src/app/stats/stats.ts"
+              },
+              {
+                "success": true,
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\index.html",
                 "parser_name": "ASTParserManager",
                 "language": "html",
                 "ast": {
@@ -9791,7 +10454,7 @@
               },
               {
                 "success": true,
-                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\main.server.ts",
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\main.server.ts",
                 "parser_name": "ASTParserManager",
                 "language": "typescript",
                 "ast": {
@@ -9863,7 +10526,7 @@
               },
               {
                 "success": true,
-                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\main.ts",
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\main.ts",
                 "parser_name": "ASTParserManager",
                 "language": "typescript",
                 "ast": {
@@ -9935,7 +10598,7 @@
               },
               {
                 "success": true,
-                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\server.ts",
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\server.ts",
                 "parser_name": "ASTParserManager",
                 "language": "typescript",
                 "ast": {
@@ -10007,7 +10670,7 @@
               },
               {
                 "success": true,
-                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\styles.css",
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\styles.css",
                 "parser_name": "ASTParserManager",
                 "language": "css",
                 "ast": {
@@ -10026,7 +10689,7 @@
               },
               {
                 "success": false,
-                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\tsconfig.app.json",
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\tsconfig.app.json",
                 "parser_name": "ASTParserManager",
                 "language": "json",
                 "ast": {
@@ -10052,7 +10715,7 @@
               },
               {
                 "success": false,
-                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\tsconfig.json",
+                "file_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\tsconfig.json",
                 "parser_name": "ASTParserManager",
                 "language": "json",
                 "ast": {
@@ -18014,8 +18677,8 @@
                   {
                     "type": "Decorator",
                     "name": "Component",
-                    "arguments": "{\n  imports: [RouterOutlet, Counter, Addition, Squarer, History],\n  selector: 'app-root',\n  styles: [],\n  template: `\n    <h1>Hello, {{ title(",
-                    "line": 8
+                    "arguments": "{\n  imports: [RouterOutlet, Counter, Addition, Squarer, History, Stats],\n  selector: 'app-root',\n  styles: [],\n  template: `\n    <h1>Hello, {{ title(",
+                    "line": 10
                   }
                 ],
                 "nodes": [],
@@ -18023,7 +18686,7 @@
                   {
                     "type": "ImportDeclaration",
                     "module": "@angular/core",
-                    "import_clause": "{ Component, computed, signal }",
+                    "import_clause": "{ Component, computed, inject, signal }",
                     "is_relative": false,
                     "is_angular": true,
                     "is_rxjs": false,
@@ -18068,11 +18731,29 @@
                   {
                     "type": "ImportDeclaration",
                     "module": "./history/history",
-                    "import_clause": "{ History, HistoryItem }",
+                    "import_clause": "{ History }",
                     "is_relative": true,
                     "is_angular": false,
                     "is_rxjs": false,
                     "line": 6
+                  },
+                  {
+                    "type": "ImportDeclaration",
+                    "module": "./stats/stats",
+                    "import_clause": "{ Stats }",
+                    "is_relative": true,
+                    "is_angular": false,
+                    "is_rxjs": false,
+                    "line": 7
+                  },
+                  {
+                    "type": "ImportDeclaration",
+                    "module": "./services/calculator_service",
+                    "import_clause": "{ CalculatorService }",
+                    "is_relative": true,
+                    "is_angular": false,
+                    "is_rxjs": false,
+                    "line": 8
                   }
                 ],
                 "ast": {
@@ -18083,7 +18764,7 @@
                     {
                       "type": "class",
                       "name": "App",
-                      "line": 32
+                      "line": 36
                     }
                   ],
                   "imports": [
@@ -18116,6 +18797,16 @@
                       "type": "ImportDeclaration",
                       "source": "./history/history",
                       "line": 6
+                    },
+                    {
+                      "type": "ImportDeclaration",
+                      "source": "./stats/stats",
+                      "line": 7
+                    },
+                    {
+                      "type": "ImportDeclaration",
+                      "source": "./services/calculator_service",
+                      "line": 8
                     }
                   ],
                   "diagnostics": []
@@ -18697,6 +19388,64 @@
                   "diagnostics": []
                 }
               },
+              "src/app/services/calculator_service.ts": {
+                "file_path": "src/app/services/calculator_service.ts",
+                "language": "typescript",
+                "decorators": [
+                  {
+                    "type": "Decorator",
+                    "name": "Injectable",
+                    "arguments": "{\n  providedIn: 'root',\n}",
+                    "line": 6
+                  }
+                ],
+                "nodes": [],
+                "imports": [
+                  {
+                    "type": "ImportDeclaration",
+                    "module": "@angular/core",
+                    "import_clause": "{ Injectable, computed, effect, signal }",
+                    "is_relative": false,
+                    "is_angular": true,
+                    "is_rxjs": false,
+                    "line": 1
+                  },
+                  {
+                    "type": "ImportDeclaration",
+                    "module": "../history/history",
+                    "import_clause": "{ HistoryItem }",
+                    "is_relative": true,
+                    "is_angular": false,
+                    "is_rxjs": false,
+                    "line": 2
+                  }
+                ],
+                "ast": {
+                  "type": "Program",
+                  "language": "typescript",
+                  "backend": "regex_fallback",
+                  "nodes": [
+                    {
+                      "type": "class",
+                      "name": "CalculatorService",
+                      "line": 9
+                    }
+                  ],
+                  "imports": [
+                    {
+                      "type": "ImportDeclaration",
+                      "source": "@angular/core",
+                      "line": 1
+                    },
+                    {
+                      "type": "ImportDeclaration",
+                      "source": "../history/history",
+                      "line": 2
+                    }
+                  ],
+                  "diagnostics": []
+                }
+              },
               "src/app/squarer/squarer.ts": {
                 "file_path": "src/app/squarer/squarer.ts",
                 "language": "typescript",
@@ -18736,6 +19485,415 @@
                       "type": "ImportDeclaration",
                       "source": "@angular/core",
                       "line": 1
+                    }
+                  ],
+                  "diagnostics": []
+                }
+              },
+              "src/app/stats/stats.css": {
+                "file_path": "src/app/stats/stats.css",
+                "language": "css",
+                "decorators": [],
+                "nodes": [],
+                "imports": [],
+                "ast": {
+                  "type": "StyleSheet",
+                  "rules": [
+                    {
+                      "type": "StyleRule",
+                      "selector": ".stats-card",
+                      "declarations": [
+                        {
+                          "property": "margin-top",
+                          "value": "20px"
+                        },
+                        {
+                          "property": "padding",
+                          "value": "16px"
+                        },
+                        {
+                          "property": "border",
+                          "value": "1px solid #cbd5e1"
+                        },
+                        {
+                          "property": "border-radius",
+                          "value": "8px"
+                        },
+                        {
+                          "property": "max-width",
+                          "value": "420px"
+                        },
+                        {
+                          "property": "background-color",
+                          "value": "#ffffff"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "StyleRule",
+                      "selector": ".stats-top",
+                      "declarations": [
+                        {
+                          "property": "display",
+                          "value": "flex"
+                        },
+                        {
+                          "property": "justify-content",
+                          "value": "space-between"
+                        },
+                        {
+                          "property": "align-items",
+                          "value": "center"
+                        },
+                        {
+                          "property": "margin-bottom",
+                          "value": "12px"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "StyleRule",
+                      "selector": ".stats-top h3",
+                      "declarations": [
+                        {
+                          "property": "margin",
+                          "value": "0"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "StyleRule",
+                      "selector": ".badge",
+                      "declarations": [
+                        {
+                          "property": "padding",
+                          "value": "3px 10px"
+                        },
+                        {
+                          "property": "border-radius",
+                          "value": "999px"
+                        },
+                        {
+                          "property": "font-size",
+                          "value": "12px"
+                        },
+                        {
+                          "property": "font-weight",
+                          "value": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "StyleRule",
+                      "selector": ".badge-gray",
+                      "declarations": [
+                        {
+                          "property": "background",
+                          "value": "#e2e8f0"
+                        },
+                        {
+                          "property": "color",
+                          "value": "#334155"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "StyleRule",
+                      "selector": ".badge-blue",
+                      "declarations": [
+                        {
+                          "property": "background",
+                          "value": "#dbeafe"
+                        },
+                        {
+                          "property": "color",
+                          "value": "#1d4ed8"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "StyleRule",
+                      "selector": ".badge-green",
+                      "declarations": [
+                        {
+                          "property": "background",
+                          "value": "#dcfce7"
+                        },
+                        {
+                          "property": "color",
+                          "value": "#15803d"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "StyleRule",
+                      "selector": ".stats-grid",
+                      "declarations": [
+                        {
+                          "property": "display",
+                          "value": "flex"
+                        },
+                        {
+                          "property": "gap",
+                          "value": "12px"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "StyleRule",
+                      "selector": ".stat-item",
+                      "declarations": [
+                        {
+                          "property": "flex",
+                          "value": "1"
+                        },
+                        {
+                          "property": "padding",
+                          "value": "10px"
+                        },
+                        {
+                          "property": "background",
+                          "value": "#f8fafc"
+                        },
+                        {
+                          "property": "border",
+                          "value": "1px solid #e2e8f0"
+                        },
+                        {
+                          "property": "border-radius",
+                          "value": "6px"
+                        },
+                        {
+                          "property": "text-align",
+                          "value": "center"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "StyleRule",
+                      "selector": ".stat-label",
+                      "declarations": [
+                        {
+                          "property": "display",
+                          "value": "block"
+                        },
+                        {
+                          "property": "font-size",
+                          "value": "12px"
+                        },
+                        {
+                          "property": "color",
+                          "value": "#64748b"
+                        }
+                      ]
+                    }
+                  ],
+                  "diagnostics": []
+                }
+              },
+              "src/app/stats/stats.html": {
+                "file_path": "src/app/stats/stats.html",
+                "language": "html",
+                "decorators": [],
+                "nodes": [],
+                "imports": [],
+                "ast": {
+                  "type": "AngularTemplate",
+                  "elements": [
+                    {
+                      "type": "Element",
+                      "tag": "div",
+                      "attributes": {
+                        "class": "stats-card"
+                      },
+                      "line": 1
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "div",
+                      "attributes": {
+                        "class": "stats-top"
+                      },
+                      "line": 2
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "h3",
+                      "attributes": {},
+                      "line": 3
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "span",
+                      "attributes": {
+                        "class": "badge badge-gray"
+                      },
+                      "line": 6
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "span",
+                      "attributes": {
+                        "class": "badge badge-blue"
+                      },
+                      "line": 9
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "span",
+                      "attributes": {
+                        "class": "badge badge-green"
+                      },
+                      "line": 12
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "div",
+                      "attributes": {
+                        "class": "stats-grid"
+                      },
+                      "line": 17
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "div",
+                      "attributes": {
+                        "class": "stat-item"
+                      },
+                      "line": 18
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "span",
+                      "attributes": {
+                        "class": "stat-label"
+                      },
+                      "line": 19
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "strong",
+                      "attributes": {},
+                      "line": 20
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "div",
+                      "attributes": {
+                        "class": "stat-item"
+                      },
+                      "line": 22
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "span",
+                      "attributes": {
+                        "class": "stat-label"
+                      },
+                      "line": 23
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "strong",
+                      "attributes": {},
+                      "line": 24
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "div",
+                      "attributes": {
+                        "class": "stat-item"
+                      },
+                      "line": 26
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "span",
+                      "attributes": {
+                        "class": "stat-label"
+                      },
+                      "line": 27
+                    },
+                    {
+                      "type": "Element",
+                      "tag": "strong",
+                      "attributes": {},
+                      "line": 28
+                    }
+                  ],
+                  "bindings": [],
+                  "events": [],
+                  "structural_directives": [],
+                  "interpolations": [
+                    {
+                      "expression": "total()",
+                      "line": 20
+                    },
+                    {
+                      "expression": "averageSum()",
+                      "line": 24
+                    },
+                    {
+                      "expression": "highestSquare()",
+                      "line": 28
+                    }
+                  ],
+                  "diagnostics": []
+                }
+              },
+              "src/app/stats/stats.ts": {
+                "file_path": "src/app/stats/stats.ts",
+                "language": "typescript",
+                "decorators": [
+                  {
+                    "type": "Decorator",
+                    "name": "Component",
+                    "arguments": "{\n  selector: 'app-stats',\n  templateUrl: './stats.html',\n  styleUrls: ['./stats.css'],\n}",
+                    "line": 4
+                  }
+                ],
+                "nodes": [],
+                "imports": [
+                  {
+                    "type": "ImportDeclaration",
+                    "module": "@angular/core",
+                    "import_clause": "{ Component, inject }",
+                    "is_relative": false,
+                    "is_angular": true,
+                    "is_rxjs": false,
+                    "line": 1
+                  },
+                  {
+                    "type": "ImportDeclaration",
+                    "module": "../services/calculator_service",
+                    "import_clause": "{ CalculatorService }",
+                    "is_relative": true,
+                    "is_angular": false,
+                    "is_rxjs": false,
+                    "line": 2
+                  }
+                ],
+                "ast": {
+                  "type": "Program",
+                  "language": "typescript",
+                  "backend": "regex_fallback",
+                  "nodes": [
+                    {
+                      "type": "class",
+                      "name": "Stats",
+                      "line": 9
+                    }
+                  ],
+                  "imports": [
+                    {
+                      "type": "ImportDeclaration",
+                      "source": "@angular/core",
+                      "line": 1
+                    },
+                    {
+                      "type": "ImportDeclaration",
+                      "source": "../services/calculator_service",
+                      "line": 2
                     }
                   ],
                   "diagnostics": []
@@ -19076,7 +20234,15 @@
               "modules": [],
               "directives": [],
               "pipes": [],
-              "services": [],
+              "services": [
+                {
+                  "name": "UnknownService",
+                  "provided_in": null,
+                  "providers": [],
+                  "file_path": "src/app/services/calculator_service.ts",
+                  "migration_note": "Map service responsibilities to React hooks, context providers, or plain modules."
+                }
+              ],
               "dependency_injection": [],
               "lifecycle": [],
               "state": [],
@@ -19097,7 +20263,7 @@
                 {
                   "decorator": "component",
                   "target": null,
-                  "metadata": "{\n  imports: [RouterOutlet, Counter, Addition, Squarer, History],\n  selector: 'app-root',\n  styles: [],\n  template: `\n    <h1>Hello, {{ title(",
+                  "metadata": "{\n  imports: [RouterOutlet, Counter, Addition, Squarer, History, Stats],\n  selector: 'app-root',\n  styles: [],\n  template: `\n    <h1>Hello, {{ title(",
                   "file_path": "src/app/app.ts",
                   "semantic_role": "Angular framework metadata"
                 },
@@ -19116,10 +20282,24 @@
                   "semantic_role": "Angular framework metadata"
                 },
                 {
+                  "decorator": "injectable",
+                  "target": null,
+                  "metadata": "{\n  providedIn: 'root',\n}",
+                  "file_path": "src/app/services/calculator_service.ts",
+                  "semantic_role": "Angular framework metadata"
+                },
+                {
                   "decorator": "component",
                   "target": null,
                   "metadata": "{\n  selector: 'app-squarer',\n  template: `\n    <p>({{ a(",
                   "file_path": "src/app/squarer/squarer.ts",
+                  "semantic_role": "Angular framework metadata"
+                },
+                {
+                  "decorator": "component",
+                  "target": null,
+                  "metadata": "{\n  selector: 'app-stats',\n  templateUrl: './stats.html',\n  styleUrls: ['./stats.css'],\n}",
+                  "file_path": "src/app/stats/stats.ts",
                   "semantic_role": "Angular framework metadata"
                 },
                 {
@@ -19132,7 +20312,7 @@
                 {
                   "decorator": "component",
                   "target": null,
-                  "metadata": "{\n  imports: [RouterOutlet, Counter, Addition, Squarer, History],\n  selector: 'app-root',\n  styles: [],\n  template: `\n    <h1>Hello, {{ title(",
+                  "metadata": "{\n  imports: [RouterOutlet, Counter, Addition, Squarer, History, Stats],\n  selector: 'app-root',\n  styles: [],\n  template: `\n    <h1>Hello, {{ title(",
                   "file_path": null,
                   "semantic_role": "Angular framework metadata"
                 },
@@ -19151,9 +20331,23 @@
                   "semantic_role": "Angular framework metadata"
                 },
                 {
+                  "decorator": "injectable",
+                  "target": null,
+                  "metadata": "{\n  providedIn: 'root',\n}",
+                  "file_path": null,
+                  "semantic_role": "Angular framework metadata"
+                },
+                {
                   "decorator": "component",
                   "target": null,
                   "metadata": "{\n  selector: 'app-squarer',\n  template: `\n    <p>({{ a(",
+                  "file_path": null,
+                  "semantic_role": "Angular framework metadata"
+                },
+                {
+                  "decorator": "component",
+                  "target": null,
+                  "metadata": "{\n  selector: 'app-stats',\n  templateUrl: './stats.html',\n  styleUrls: ['./stats.css'],\n}",
                   "file_path": null,
                   "semantic_role": "Angular framework metadata"
                 }
@@ -19460,7 +20654,87 @@
                     "decorators"
                   ]
                 },
+                "src/app/services/calculator_service.ts": {
+                  "analyzed": true,
+                  "categories": [
+                    "components",
+                    "modules",
+                    "directives",
+                    "pipes",
+                    "services",
+                    "dependency_injection",
+                    "lifecycle",
+                    "state",
+                    "signals",
+                    "observables",
+                    "business_logic",
+                    "template_bindings",
+                    "forms",
+                    "routing",
+                    "decorators"
+                  ]
+                },
                 "src/app/squarer/squarer.ts": {
+                  "analyzed": true,
+                  "categories": [
+                    "components",
+                    "modules",
+                    "directives",
+                    "pipes",
+                    "services",
+                    "dependency_injection",
+                    "lifecycle",
+                    "state",
+                    "signals",
+                    "observables",
+                    "business_logic",
+                    "template_bindings",
+                    "forms",
+                    "routing",
+                    "decorators"
+                  ]
+                },
+                "src/app/stats/stats.css": {
+                  "analyzed": true,
+                  "categories": [
+                    "components",
+                    "modules",
+                    "directives",
+                    "pipes",
+                    "services",
+                    "dependency_injection",
+                    "lifecycle",
+                    "state",
+                    "signals",
+                    "observables",
+                    "business_logic",
+                    "template_bindings",
+                    "forms",
+                    "routing",
+                    "decorators"
+                  ]
+                },
+                "src/app/stats/stats.html": {
+                  "analyzed": true,
+                  "categories": [
+                    "components",
+                    "modules",
+                    "directives",
+                    "pipes",
+                    "services",
+                    "dependency_injection",
+                    "lifecycle",
+                    "state",
+                    "signals",
+                    "observables",
+                    "business_logic",
+                    "template_bindings",
+                    "forms",
+                    "routing",
+                    "decorators"
+                  ]
+                },
+                "src/app/stats/stats.ts": {
                   "analyzed": true,
                   "categories": [
                     "components",
@@ -19641,7 +20915,7 @@
                   "decorators"
                 ],
                 "strict": false,
-                "input_file_count": 23
+                "input_file_count": 27
               }
             },
             "graph": {
@@ -19715,7 +20989,7 @@
         "registry_objects": 0
       },
       "status": "completed",
-      "created_at": "2026-12-20T12:31:42.643866+00:00"
+      "created_at": "2026-12-21T08:51:50.215469+00:00"
     }
   },
   "compatibility_result": {
@@ -19877,9 +21151,9 @@
     {
       "stage": "initialization",
       "status": "completed",
-      "started_at": "2026-12-20T12:31:42.131669+00:00",
-      "completed_at": "2026-12-20T12:31:42.132172+00:00",
-      "duration_seconds": 0.0005,
+      "started_at": "2026-12-21T08:51:49.860320+00:00",
+      "completed_at": "2026-12-21T08:51:49.860510+00:00",
+      "duration_seconds": 0.0002,
       "files_processed": 0,
       "files_converted": 0,
       "files_skipped": 0,
@@ -19894,9 +21168,9 @@
     {
       "stage": "project_validation",
       "status": "completed",
-      "started_at": "2026-12-20T12:31:42.132230+00:00",
-      "completed_at": "2026-12-20T12:31:42.150627+00:00",
-      "duration_seconds": 0.0184,
+      "started_at": "2026-12-21T08:51:49.860534+00:00",
+      "completed_at": "2026-12-21T08:51:49.872744+00:00",
+      "duration_seconds": 0.0122,
       "files_processed": 0,
       "files_converted": 0,
       "files_skipped": 0,
@@ -19911,9 +21185,9 @@
     {
       "stage": "project_analysis",
       "status": "completed",
-      "started_at": "2026-12-20T12:31:42.150666+00:00",
-      "completed_at": "2026-12-20T12:31:42.690349+00:00",
-      "duration_seconds": 0.5397,
+      "started_at": "2026-12-21T08:51:49.872771+00:00",
+      "completed_at": "2026-12-21T08:51:50.250726+00:00",
+      "duration_seconds": 0.378,
       "files_processed": 0,
       "files_converted": 0,
       "files_skipped": 0,
@@ -19928,9 +21202,9 @@
     {
       "stage": "compatibility_analysis",
       "status": "completed",
-      "started_at": "2026-12-20T12:31:42.690394+00:00",
-      "completed_at": "2026-12-20T12:31:42.691099+00:00",
-      "duration_seconds": 0.0007,
+      "started_at": "2026-12-21T08:51:50.250830+00:00",
+      "completed_at": "2026-12-21T08:51:50.251416+00:00",
+      "duration_seconds": 0.0006,
       "files_processed": 0,
       "files_converted": 0,
       "files_skipped": 0,
@@ -19945,9 +21219,9 @@
     {
       "stage": "conversion_planning",
       "status": "completed",
-      "started_at": "2026-12-20T12:31:42.691129+00:00",
-      "completed_at": "2026-12-20T12:31:42.692166+00:00",
-      "duration_seconds": 0.001,
+      "started_at": "2026-12-21T08:51:50.251432+00:00",
+      "completed_at": "2026-12-21T08:51:50.251998+00:00",
+      "duration_seconds": 0.0006,
       "files_processed": 0,
       "files_converted": 0,
       "files_skipped": 0,
@@ -19962,9 +21236,9 @@
     {
       "stage": "component_conversion",
       "status": "completed",
-      "started_at": "2026-12-20T12:31:42.692203+00:00",
-      "completed_at": "2026-12-20T12:31:43.604656+00:00",
-      "duration_seconds": 0.9125,
+      "started_at": "2026-12-21T08:51:50.252015+00:00",
+      "completed_at": "2026-12-21T08:51:50.776418+00:00",
+      "duration_seconds": 0.5244,
       "files_processed": 0,
       "files_converted": 0,
       "files_skipped": 0,
@@ -19979,8 +21253,8 @@
     {
       "stage": "template_conversion",
       "status": "completed",
-      "started_at": "2026-12-20T12:31:43.604707+00:00",
-      "completed_at": "2026-12-20T12:31:43.604859+00:00",
+      "started_at": "2026-12-21T08:51:50.776440+00:00",
+      "completed_at": "2026-12-21T08:51:50.776498+00:00",
       "duration_seconds": 0.0001,
       "files_processed": 0,
       "files_converted": 0,
@@ -19996,9 +21270,9 @@
     {
       "stage": "style_conversion",
       "status": "completed",
-      "started_at": "2026-12-20T12:31:43.604871+00:00",
-      "completed_at": "2026-12-20T12:31:43.719172+00:00",
-      "duration_seconds": 0.1143,
+      "started_at": "2026-12-21T08:51:50.776504+00:00",
+      "completed_at": "2026-12-21T08:51:50.782825+00:00",
+      "duration_seconds": 0.0063,
       "files_processed": 0,
       "files_converted": 0,
       "files_skipped": 0,
@@ -20013,9 +21287,9 @@
     {
       "stage": "routing_conversion",
       "status": "completed",
-      "started_at": "2026-12-20T12:31:43.719239+00:00",
-      "completed_at": "2026-12-20T12:31:43.719641+00:00",
-      "duration_seconds": 0.0004,
+      "started_at": "2026-12-21T08:51:50.782851+00:00",
+      "completed_at": "2026-12-21T08:51:50.782967+00:00",
+      "duration_seconds": 0.0001,
       "files_processed": 0,
       "files_converted": 0,
       "files_skipped": 0,
@@ -20030,8 +21304,8 @@
     {
       "stage": "state_conversion",
       "status": "completed",
-      "started_at": "2026-12-20T12:31:43.719688+00:00",
-      "completed_at": "2026-12-20T12:31:43.719835+00:00",
+      "started_at": "2026-12-21T08:51:50.782977+00:00",
+      "completed_at": "2026-12-21T08:51:50.783045+00:00",
       "duration_seconds": 0.0001,
       "files_processed": 0,
       "files_converted": 0,
@@ -20047,9 +21321,9 @@
     {
       "stage": "service_conversion",
       "status": "completed",
-      "started_at": "2026-12-20T12:31:43.719852+00:00",
-      "completed_at": "2026-12-20T12:31:43.720102+00:00",
-      "duration_seconds": 0.0002,
+      "started_at": "2026-12-21T08:51:50.783053+00:00",
+      "completed_at": "2026-12-21T08:51:50.783162+00:00",
+      "duration_seconds": 0.0001,
       "files_processed": 0,
       "files_converted": 0,
       "files_skipped": 0,
@@ -20064,9 +21338,9 @@
     {
       "stage": "project_generation",
       "status": "completed",
-      "started_at": "2026-12-20T12:31:43.720120+00:00",
-      "completed_at": "2026-12-20T12:32:00.690552+00:00",
-      "duration_seconds": 16.9704,
+      "started_at": "2026-12-21T08:51:50.783171+00:00",
+      "completed_at": "2026-12-21T08:51:51.660745+00:00",
+      "duration_seconds": 0.8776,
       "files_processed": 0,
       "files_converted": 0,
       "files_skipped": 0,
@@ -20081,9 +21355,9 @@
     {
       "stage": "validation",
       "status": "completed",
-      "started_at": "2026-12-20T12:32:00.690587+00:00",
-      "completed_at": "2026-12-20T12:32:00.691093+00:00",
-      "duration_seconds": 0.0005,
+      "started_at": "2026-12-21T08:51:51.660792+00:00",
+      "completed_at": "2026-12-21T08:51:51.661059+00:00",
+      "duration_seconds": 0.0003,
       "files_processed": 0,
       "files_converted": 0,
       "files_skipped": 0,
@@ -20098,9 +21372,9 @@
     {
       "stage": "report_generation",
       "status": "completed",
-      "started_at": "2026-12-20T12:32:00.707199+00:00",
-      "completed_at": "2026-12-20T12:32:01.201471+00:00",
-      "duration_seconds": 0.4943,
+      "started_at": "2026-12-21T08:51:51.664819+00:00",
+      "completed_at": "2026-12-21T08:51:51.671967+00:00",
+      "duration_seconds": 0.0071,
       "files_processed": 0,
       "files_converted": 0,
       "files_skipped": 0,
@@ -20136,7 +21410,10 @@
     "src\\components\\History.css",
     "src\\components\\History.jsx",
     "src\\components\\Squarer.jsx",
+    "src\\components\\Stats.css",
+    "src\\components\\Stats.jsx",
     "src\\context\\.gitkeep",
+    "src\\context\\CalculatorServiceContext.jsx",
     "src\\hooks\\.gitkeep",
     "src\\index.css",
     "src\\main.jsx",
@@ -20160,20 +21437,20 @@
     "converted_files": 0,
     "failed_files": 0,
     "skipped_files": 0,
-    "generated_files": 32,
+    "generated_files": 35,
     "file_success_rate": 0.0,
     "total_errors": 0,
     "total_warnings": 0,
     "total_issues": 0,
-    "duration_seconds": 19.0707
+    "duration_seconds": 1.8122
   },
   "summary": {
-    "job_id": "d10d5896",
+    "job_id": "31dc88df",
     "status": "completed",
     "source_framework": "angular",
     "target_framework": "react",
-    "source_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app",
-    "output_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\_ast_stage\\frontend_out",
+    "source_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app",
+    "output_path": "D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\_ast_stage\\frontend_out",
     "compatibility_score": null,
     "validation_valid": null,
     "statistics": {
@@ -20184,12 +21461,12 @@
       "converted_files": 0,
       "failed_files": 0,
       "skipped_files": 0,
-      "generated_files": 32,
+      "generated_files": 35,
       "file_success_rate": 0.0,
       "total_errors": 0,
       "total_warnings": 0,
       "total_issues": 0,
-      "duration_seconds": 19.0707
+      "duration_seconds": 1.8122
     },
     "errors": [],
     "warnings": [],
@@ -20198,7 +21475,7 @@
   "metadata": {
     "source_framework": "angular",
     "target_framework": "react",
-    "generated_file_count": 32,
+    "generated_file_count": 35,
     "stage_count": 14,
     "error_count": 0,
     "warning_count": 0

@@ -3,31 +3,31 @@
     "project_name": "converted-react-app",
     "source_framework": "Angular",
     "target_framework": "React",
-    "generated_at": "2026-12-20T12:32:00.708097+00:00",
+    "generated_at": "2026-12-21T08:51:51.665392+00:00",
     "summary": {
         "project_name": "converted-react-app",
         "source_framework": "Angular",
         "target_framework": "React",
         "conversion_status": "partial",
         "files": {
-            "total": 23,
-            "converted": 7,
-            "skipped": 16,
+            "total": 27,
+            "converted": 10,
+            "skipped": 17,
             "failed": 0
         },
         "issues": {
             "warnings": 0,
             "errors": 0,
-            "unsupported_features": 5
+            "unsupported_features": 6
         },
-        "conversion_percentage": 30.43,
+        "conversion_percentage": 37.04,
         "metadata": {}
     },
     "statistics": {
         "files": {
-            "total": 23,
-            "converted": 7,
-            "skipped": 16,
+            "total": 27,
+            "converted": 10,
+            "skipped": 17,
             "failed": 0
         },
         "components": {
@@ -55,7 +55,7 @@
             "successful": 0,
             "failed": 0
         },
-        "conversion_percentage": 30.43,
+        "conversion_percentage": 37.04,
         "transformation_success_percentage": 0.0,
         "processing_time_seconds": 0.0,
         "warnings_count": 0,
@@ -63,21 +63,21 @@
         "custom_statistics": {}
     },
     "feature_coverage": {
-        "total_features": 5,
-        "fully_supported": 5,
+        "total_features": 6,
+        "fully_supported": 6,
         "partially_supported": 0,
         "unsupported_or_review_required": 0,
         "coverage_percentage": 100.0,
         "partial_percentage": 0.0,
         "unsupported_percentage": 0.0,
         "status_counts": {
-            "partially_supported": 0,
-            "partial": 0,
-            "manual_review": 0,
-            "unsupported": 0,
             "supported": 0,
-            "converted": 5,
-            "unknown": 0
+            "unsupported": 0,
+            "unknown": 0,
+            "partially_supported": 0,
+            "manual_review": 0,
+            "converted": 6,
+            "partial": 0
         },
         "features": [
             {
@@ -119,6 +119,14 @@
                 "target_file": null,
                 "description": "",
                 "metadata": {}
+            },
+            {
+                "feature_name": "Stats",
+                "status": "converted",
+                "source_file": null,
+                "target_file": null,
+                "description": "",
+                "metadata": {}
             }
         ]
     },
@@ -137,12 +145,12 @@
     "warning_report": {
         "total_warnings": 0,
         "severity_counts": {
-            "critical": 0,
-            "medium": 0,
             "low": 0,
-            "info": 0,
+            "unknown": 0,
+            "medium": 0,
+            "critical": 0,
             "high": 0,
-            "unknown": 0
+            "info": 0
         },
         "category_counts": {},
         "warnings": []
@@ -184,7 +192,7 @@
                 "called": true,
                 "method": "normalize_file",
                 "status": "executed",
-                "note": "normalized 23 files"
+                "note": "normalized 27 files"
             },
             "04": {
                 "folder": "04_semantic_analysis_package/04_semantic_analysis",
@@ -234,7 +242,7 @@
                 "called": true,
                 "method": "execute_pipeline",
                 "status": "executed",
-                "note": "transformed 5 components"
+                "note": "transformed 6 components"
             },
             "09": {
                 "folder": "09_react_ast",
@@ -324,7 +332,7 @@
                 "called": true,
                 "method": "create_output",
                 "status": "executed",
-                "note": "wrote 12 files"
+                "note": "wrote 15 files"
             },
             "18": {
                 "folder": "18_reporting",
@@ -482,7 +490,7 @@
                         "class": "ComponentFileMapper",
                         "method": "map_file",
                         "status": "executed_with_note",
-                        "note": "ValueError: Unsupported Angular component file: D:\\backend\\languge convertor\\backend\\media\\jobs\\d10d5896\\source\\angluar\\my-minimal-app\\src\\app\\app.ts"
+                        "note": "ValueError: Unsupported Angular component file: D:\\backend\\languge convertor\\backend\\media\\jobs\\31dc88df\\source\\angluar\\my-minimal-app\\src\\app\\app.ts"
                     },
                     "mapping/configuration_file_mapper.py": {
                         "called": true,
@@ -635,12 +643,12 @@
             "22": {
                 "folder": "feature_conversion",
                 "class": "FeatureConversionManager",
-                "py_files": 277,
+                "py_files": 573,
                 "loaded": true,
                 "called": true,
                 "method": "convert_project",
                 "status": "executed",
-                "note": "detected=14, completed=7, skipped=6, root=7/7, subpackages=16/16",
+                "note": "detected=19, completed=9, skipped=9, root=7/7, subpackages=16/16, services_subpackages=21/21",
                 "root_modules_trace": {
                     "feature_registry.py": {
                         "called": true,
@@ -737,7 +745,7 @@
                     "services": {
                         "called": true,
                         "status": "executed",
-                        "note": ""
+                        "note": "services_subpackages=21/21"
                     },
                     "signals": {
                         "called": true,
@@ -760,16 +768,128 @@
                         "note": ""
                     }
                 },
+                "services_subpackages_trace": {
+                    "api": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "authentication": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "business_logic": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "circular_dependencies": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "communication": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "dependency_injection": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "detection": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "effects": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "error_handling": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "generation": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "mapping": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "methods": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "persistence": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "properties": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "registry": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "rxjs_integration": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "service_scope": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "services_analysis": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "state_management": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "transformation": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    },
+                    "validation": {
+                        "called": true,
+                        "status": "executed",
+                        "note": ""
+                    }
+                },
                 "detected_features": [
                     "business_logic",
+                    "financial_calculations",
                     "components",
                     "host_bindings",
                     "inputs",
                     "outputs",
+                    "dependency_injection",
                     "providers",
                     "error_handling",
                     "routing",
+                    "rxjs_operators",
+                    "services",
                     "computed",
+                    "effects",
                     "signals",
                     "styles",
                     "control_flow",
@@ -778,8 +898,10 @@
                 ],
                 "completed_features": [
                     "components",
+                    "dependency_injection",
                     "error_handling",
                     "routing",
+                    "services",
                     "computed",
                     "signals",
                     "templates",
@@ -787,9 +909,12 @@
                 ],
                 "skipped_features": [
                     "business_logic",
+                    "financial_calculations",
                     "inputs",
                     "outputs",
                     "providers",
+                    "rxjs_operators",
+                    "effects",
                     "styles",
                     "control_flow"
                 ],

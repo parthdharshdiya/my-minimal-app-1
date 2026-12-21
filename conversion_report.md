@@ -2,23 +2,23 @@
 
 - **Source:** Angular
 - **Target:** React
-- **Generated:** 2026-12-20T12:32:00.708097+00:00
+- **Generated:** 2026-12-21T08:51:51.665392+00:00
 - **Status:** partial
 
 ## 1. Conversion Summary
 
-- Total files: 23
-- Converted files: 7
-- Skipped files: 16
+- Total files: 27
+- Converted files: 10
+- Skipped files: 17
 - Failed files: 0
-- Conversion percentage: 30.43%
+- Conversion percentage: 37.04%
 
 ## 2. Conversion Statistics
 
 ### Files
-- Total: 23
-- Converted: 7
-- Skipped: 16
+- Total: 27
+- Converted: 10
+- Skipped: 17
 - Failed: 0
 
 ### Components
@@ -46,7 +46,7 @@
 - Successful: 0
 - Failed: 0
 
-- conversion_percentage: 30.43
+- conversion_percentage: 37.04
 - transformation_success_percentage: 0.0
 - processing_time_seconds: 0.0
 - warnings_count: 0
@@ -55,8 +55,8 @@
 
 ## 3. Feature Coverage
 
-- Total features: 5
-- Fully supported: 5
+- Total features: 6
+- Fully supported: 6
 - Partially supported: 0
 - Unsupported or manual review: 0
 - Coverage: 100.0%
@@ -70,6 +70,7 @@
 | Counter | converted | - |
 | History | converted | - |
 | Squarer | converted | - |
+| Stats | converted | - |
 
 ## 4. Unsupported Features
 

@@ -1,7 +1,7 @@
-*{
+/* *{
     display: flex;
     justify-content: center;
-}
+} */
 .counter-box {
   background-color: #dbeafe;
   margin-top: 20px;
